@@ -1,0 +1,92 @@
+[
+  {
+    "id": "guided",
+    "decoded_seconds": 63.2,
+    "bell_correlation": 1.0,
+    "peak": 0.6312
+  },
+  {
+    "id": "anxious",
+    "decoded_seconds": 63.2,
+    "bell_correlation": 1.0,
+    "peak": 0.5795
+  },
+  {
+    "id": "grief",
+    "decoded_seconds": 63.2,
+    "bell_correlation": 1.0,
+    "peak": 0.4462
+  },
+  {
+    "id": "lonely",
+    "decoded_seconds": 63.2,
+    "bell_correlation": 1.0,
+    "peak": 0.4971
+  },
+  {
+    "id": "overthinking",
+    "decoded_seconds": 63.2,
+    "bell_correlation": 1.0,
+    "peak": 0.6638
+  },
+  {
+    "id": "overwhelmed",
+    "decoded_seconds": 63.2,
+    "bell_correlation": 1.0,
+    "peak": 0.5372
+  },
+  {
+    "id": "peace",
+    "decoded_seconds": 63.2,
+    "bell_correlation": 1.0,
+    "peak": 0.4731
+  },
+  {
+    "id": "powerless",
+    "decoded_seconds": 63.2,
+    "bell_correlation": 1.0,
+    "peak": 0.5858
+  },
+  {
+    "id": "tired",
+    "decoded_seconds": 63.2,
+    "bell_correlation": 1.0,
+    "peak": 0.6451
+  },
+  {
+    "id": "session-1",
+    "decoded_seconds": 63.2,
+    "bell_correlation": 1.0,
+    "peak": 0.6312
+  },
+  {
+    "id": "session-3",
+    "decoded_seconds": 183.2,
+    "bell_correlation": 1.0,
+    "peak": 0.6932
+  },
+  {
+    "id": "session-5",
+    "decoded_seconds": 303.2,
+    "bell_correlation": 1.0,
+    "peak": 0.7186
+  },
+  {
+    "id": "session-10",
+    "decoded_seconds": 603.2,
+    "bell_correlation": 1.0,
+    "peak": 0.649
+  },
+  {
+    "id": "session-15",
+    "decoded_seconds": 903.2,
+    "bell_correlation": 1.0,
+    "peak": 0.7853
+  },
+  {
+    "id": "session-30",
+    "decoded_seconds": 1803.2,
+    "bell_correlation": 1.0,
+    "peak": 0.6352
+  }
+]

@@ -40,3 +40,6 @@ See `docs/V0.5.5-RELEASE.md` for short sound-and-bell pilot tracks, smoother loo
 
 ## v0.5.6 — vocal AUM audition
 See docs/V0.5.6-RELEASE.md. This candidate includes licensed vocal AUM, replaces AUM preset bell tracks, and prevents missed fallback bells on unlock. Natural narration and real-device validation remain outstanding. Production AI unchanged.
+
+## v0.6 recorded-audio release
+See [release notes](docs/V0.6-RELEASE.md). Production assets are now bundled; no live TTS or AI usage for preset meditation playback. Public AI remains disabled.

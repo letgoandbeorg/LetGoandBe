@@ -1,53 +1,52 @@
 [
   {
     "key": "guided-0",
-    "text": "Arrive as you are. There is nothing to achieve.",
+    "text": "Arrive. Just as you are.",
     "phrases": [
-      "Arrive as you are.",
-      "There is nothing to achieve."
+      "Arrive.",
+      "Just as you are."
     ],
-    "pause_seconds": 1.5,
+    "pause_seconds": 2.0,
     "offset": 0
   },
   {
     "key": "guided-1",
-    "text": "Notice a sound, the light, or your feet on the ground.",
+    "text": "Perhaps notice a sound. Or the light around you. Or your feet on the ground.",
     "phrases": [
-      "Notice a sound.",
-      "The light.",
+      "Perhaps notice a sound.",
+      "Or the light around you.",
       "Or your feet on the ground."
     ],
-    "pause_seconds": 1.5,
+    "pause_seconds": 2.0,
     "offset": 12
   },
   {
     "key": "guided-2",
-    "text": "If a thought appears, notice it. You need not follow it.",
+    "text": "If a thought appears. You can just let it be.",
     "phrases": [
-      "If a thought appears,",
-      "notice it.",
-      "You need not follow it."
+      "If a thought appears.",
+      "You can just let it be."
     ],
-    "pause_seconds": 1.5,
-    "offset": 24
+    "pause_seconds": 2.0,
+    "offset": 26
   },
   {
     "key": "guided-3",
-    "text": "Allow this moment to be as it is.",
+    "text": "There is nothing you need to change.",
     "phrases": [
-      "Allow this moment to be as it is."
+      "There is nothing you need to change."
     ],
-    "pause_seconds": 1.5,
-    "offset": 38
+    "pause_seconds": 2.0,
+    "offset": 40
   },
   {
     "key": "guided-4",
-    "text": "Carry a little of this awareness into your day.",
+    "text": "Take a little of this space into your day.",
     "phrases": [
-      "Carry a little of this awareness into your day."
+      "Take a little of this space into your day."
     ],
-    "pause_seconds": 1.5,
-    "offset": 50
+    "pause_seconds": 2.0,
+    "offset": 51
   },
   {
     "key": "overwhelmed-0",
@@ -55,7 +54,7 @@
     "phrases": [
       "You need not attend to everything at once."
     ],
-    "pause_seconds": 1.5,
+    "pause_seconds": 2.0,
     "offset": 0
   },
   {
@@ -64,36 +63,35 @@
     "phrases": [
       "Notice one steady thing around you."
     ],
-    "pause_seconds": 1.5,
+    "pause_seconds": 2.0,
     "offset": 12
   },
   {
     "key": "overwhelmed-2",
-    "text": "Let other demands wait for this moment, if you can.",
+    "text": "If you can, let other demands wait for this moment.",
     "phrases": [
-      "Let other demands wait for this moment,",
-      "if you can."
+      "If you can, let other demands wait for this moment."
     ],
-    "pause_seconds": 1.5,
+    "pause_seconds": 2.0,
     "offset": 24
   },
   {
     "key": "overwhelmed-3",
-    "text": "There is room for one small step, not everything.",
+    "text": "There is room for one small step. You do not have to do everything.",
     "phrases": [
-      "There is room for one small step,",
-      "not everything."
+      "There is room for one small step.",
+      "You do not have to do everything."
     ],
-    "pause_seconds": 1.5,
+    "pause_seconds": 2.0,
     "offset": 38
   },
   {
     "key": "overwhelmed-4",
-    "text": "Choose one kind thing to do next.",
+    "text": "Perhaps choose one kind thing to do next.",
     "phrases": [
-      "Choose one kind thing to do next."
+      "Perhaps choose one kind thing to do next."
     ],
-    "pause_seconds": 1.5,
+    "pause_seconds": 2.0,
     "offset": 50
   },
   {
@@ -102,27 +100,27 @@
     "phrases": [
       "Thoughts can be here without needing an answer."
     ],
-    "pause_seconds": 1.5,
+    "pause_seconds": 2.0,
     "offset": 0
   },
   {
     "key": "overthinking-1",
-    "text": "Notice the space around you, or a sound nearby.",
+    "text": "Perhaps notice the space around you. Or a sound nearby.",
     "phrases": [
-      "Notice the space around you,",
-      "or a sound nearby."
+      "Perhaps notice the space around you.",
+      "Or a sound nearby."
     ],
-    "pause_seconds": 1.5,
+    "pause_seconds": 2.0,
     "offset": 12
   },
   {
     "key": "overthinking-2",
-    "text": "When a thought comes, gently return to what you notice.",
+    "text": "When a thought comes. You can gently return to what is around you.",
     "phrases": [
-      "When a thought comes,",
-      "gently return to what you notice."
+      "When a thought comes.",
+      "You can gently return to what is around you."
     ],
-    "pause_seconds": 1.5,
+    "pause_seconds": 2.0,
     "offset": 24
   },
   {
@@ -131,7 +129,7 @@
     "phrases": [
       "Nothing needs to be solved in this minute."
     ],
-    "pause_seconds": 1.5,
+    "pause_seconds": 2.0,
     "offset": 38
   },
   {
@@ -140,7 +138,7 @@
     "phrases": [
       "Take that space into your next activity."
     ],
-    "pause_seconds": 1.5,
+    "pause_seconds": 2.0,
     "offset": 50
   },
   {
@@ -149,7 +147,7 @@
     "phrases": [
       "Keep your eyes open if that feels better."
     ],
-    "pause_seconds": 1.5,
+    "pause_seconds": 2.0,
     "offset": 0
   },
   {
@@ -158,17 +156,16 @@
     "phrases": [
       "Find a colour or a steady object nearby."
     ],
-    "pause_seconds": 1.5,
+    "pause_seconds": 2.0,
     "offset": 12
   },
   {
     "key": "anxious-2",
-    "text": "Feel the support beneath you, if comfortable.",
+    "text": "If comfortable, feel the support beneath you.",
     "phrases": [
-      "Feel the support beneath you,",
-      "if comfortable."
+      "If comfortable, feel the support beneath you."
     ],
-    "pause_seconds": 1.5,
+    "pause_seconds": 2.0,
     "offset": 24
   },
   {
@@ -177,7 +174,7 @@
     "phrases": [
       "You can stop or move whenever you need."
     ],
-    "pause_seconds": 1.5,
+    "pause_seconds": 2.0,
     "offset": 38
   },
   {
@@ -186,7 +183,7 @@
     "phrases": [
       "Consider reaching out if you need support."
     ],
-    "pause_seconds": 1.5,
+    "pause_seconds": 2.0,
     "offset": 50
   },
   {
@@ -195,16 +192,16 @@
     "phrases": [
       "There is room for how you feel today."
     ],
-    "pause_seconds": 1.5,
+    "pause_seconds": 2.0,
     "offset": 0
   },
   {
     "key": "lonely-1",
-    "text": "Notice the ordinary world around you.",
+    "text": "Perhaps notice the ordinary world around you.",
     "phrases": [
-      "Notice the ordinary world around you."
+      "Perhaps notice the ordinary world around you."
     ],
-    "pause_seconds": 1.5,
+    "pause_seconds": 2.0,
     "offset": 12
   },
   {
@@ -213,7 +210,7 @@
     "phrases": [
       "You do not need to force yourself to feel differently."
     ],
-    "pause_seconds": 1.5,
+    "pause_seconds": 2.0,
     "offset": 24
   },
   {
@@ -222,7 +219,7 @@
     "phrases": [
       "Consider someone you might safely connect with."
     ],
-    "pause_seconds": 1.5,
+    "pause_seconds": 2.0,
     "offset": 38
   },
   {
@@ -231,7 +228,7 @@
     "phrases": [
       "A small hello can be a beginning."
     ],
-    "pause_seconds": 1.5,
+    "pause_seconds": 2.0,
     "offset": 50
   },
   {
@@ -240,16 +237,16 @@
     "phrases": [
       "You do not have to make sense of your sadness."
     ],
-    "pause_seconds": 1.5,
+    "pause_seconds": 2.0,
     "offset": 0
   },
   {
     "key": "grief-1",
-    "text": "Look around and notice something steady.",
+    "text": "You might look around for something steady.",
     "phrases": [
-      "Look around and notice something steady."
+      "You might look around for something steady."
     ],
-    "pause_seconds": 1.5,
+    "pause_seconds": 2.0,
     "offset": 12
   },
   {
@@ -258,7 +255,7 @@
     "phrases": [
       "Let feelings be present only as much as feels manageable."
     ],
-    "pause_seconds": 1.5,
+    "pause_seconds": 2.0,
     "offset": 24
   },
   {
@@ -267,7 +264,7 @@
     "phrases": [
       "You are allowed to seek comfort and company."
     ],
-    "pause_seconds": 1.5,
+    "pause_seconds": 2.0,
     "offset": 38
   },
   {
@@ -276,7 +273,7 @@
     "phrases": [
       "Give yourself some kindness as you leave."
     ],
-    "pause_seconds": 1.5,
+    "pause_seconds": 2.0,
     "offset": 50
   },
   {
@@ -285,7 +282,7 @@
     "phrases": [
       "Not everything is yours to resolve."
     ],
-    "pause_seconds": 1.5,
+    "pause_seconds": 2.0,
     "offset": 0
   },
   {
@@ -294,7 +291,7 @@
     "phrases": [
       "Notice something within your immediate reach."
     ],
-    "pause_seconds": 1.5,
+    "pause_seconds": 2.0,
     "offset": 12
   },
   {
@@ -303,7 +300,7 @@
     "phrases": [
       "Consider one thing you could influence today."
     ],
-    "pause_seconds": 1.5,
+    "pause_seconds": 2.0,
     "offset": 24
   },
   {
@@ -312,7 +309,7 @@
     "phrases": [
       "Let the rest remain unresolved for this minute."
     ],
-    "pause_seconds": 1.5,
+    "pause_seconds": 2.0,
     "offset": 38
   },
   {
@@ -321,7 +318,7 @@
     "phrases": [
       "A small compassionate action still matters."
     ],
-    "pause_seconds": 1.5,
+    "pause_seconds": 2.0,
     "offset": 50
   },
   {
@@ -330,7 +327,7 @@
     "phrases": [
       "There is no need to perform or achieve here."
     ],
-    "pause_seconds": 1.5,
+    "pause_seconds": 2.0,
     "offset": 0
   },
   {
@@ -339,18 +336,18 @@
     "phrases": [
       "Notice a texture or the temperature around you."
     ],
-    "pause_seconds": 1.5,
+    "pause_seconds": 2.0,
     "offset": 12
   },
   {
     "key": "tired-2",
-    "text": "You can move, rest, or simply sit as you are.",
+    "text": "You can move if you wish. Or rest. Or simply sit as you are.",
     "phrases": [
-      "You can move,",
-      "rest,",
-      "or simply sit as you are."
+      "You can move if you wish.",
+      "Or rest.",
+      "Or simply sit as you are."
     ],
-    "pause_seconds": 1.5,
+    "pause_seconds": 2.0,
     "offset": 24
   },
   {
@@ -359,7 +356,7 @@
     "phrases": [
       "No particular feeling is required."
     ],
-    "pause_seconds": 1.5,
+    "pause_seconds": 2.0,
     "offset": 38
   },
   {
@@ -368,7 +365,7 @@
     "phrases": [
       "Consider what would support you next."
     ],
-    "pause_seconds": 1.5,
+    "pause_seconds": 2.0,
     "offset": 50
   },
   {
@@ -377,16 +374,17 @@
     "phrases": [
       "Take this moment just as it comes."
     ],
-    "pause_seconds": 1.5,
+    "pause_seconds": 2.0,
     "offset": 0
   },
   {
     "key": "peace-1",
-    "text": "Notice a sound or the light around you.",
+    "text": "Perhaps notice a sound. Or the light around you.",
     "phrases": [
-      "Notice a sound or the light around you."
+      "Perhaps notice a sound.",
+      "Or the light around you."
     ],
-    "pause_seconds": 1.5,
+    "pause_seconds": 2.0,
     "offset": 12
   },
   {
@@ -395,7 +393,7 @@
     "phrases": [
       "Let attention settle wherever it feels comfortable."
     ],
-    "pause_seconds": 1.5,
+    "pause_seconds": 2.0,
     "offset": 24
   },
   {
@@ -404,7 +402,7 @@
     "phrases": [
       "There is nothing more you need from this minute."
     ],
-    "pause_seconds": 1.5,
+    "pause_seconds": 2.0,
     "offset": 38
   },
   {
@@ -413,58 +411,57 @@
     "phrases": [
       "Return gently to the rest of your day."
     ],
-    "pause_seconds": 1.5,
+    "pause_seconds": 2.0,
     "offset": 50
   },
   {
     "key": "session-1-0",
-    "text": "Arrive as you are. There is nothing to achieve.",
+    "text": "Arrive. Just as you are.",
     "phrases": [
-      "Arrive as you are.",
-      "There is nothing to achieve."
+      "Arrive.",
+      "Just as you are."
     ],
-    "pause_seconds": 1.5,
+    "pause_seconds": 2.0,
     "offset": 0
   },
   {
     "key": "session-1-1",
-    "text": "Notice a sound, the light, or your feet on the ground.",
+    "text": "Perhaps notice a sound. Or the light around you. Or your feet on the ground.",
     "phrases": [
-      "Notice a sound.",
-      "The light.",
+      "Perhaps notice a sound.",
+      "Or the light around you.",
       "Or your feet on the ground."
     ],
-    "pause_seconds": 1.5,
+    "pause_seconds": 2.0,
     "offset": 12
   },
   {
     "key": "session-1-2",
-    "text": "If a thought appears, notice it. You need not follow it.",
+    "text": "If a thought appears. You can just let it be.",
     "phrases": [
-      "If a thought appears,",
-      "notice it.",
-      "You need not follow it."
+      "If a thought appears.",
+      "You can just let it be."
     ],
-    "pause_seconds": 1.5,
-    "offset": 24
+    "pause_seconds": 2.0,
+    "offset": 26
   },
   {
     "key": "session-1-3",
-    "text": "Allow this moment to be as it is.",
+    "text": "There is nothing you need to change.",
     "phrases": [
-      "Allow this moment to be as it is."
+      "There is nothing you need to change."
     ],
-    "pause_seconds": 1.5,
-    "offset": 38
+    "pause_seconds": 2.0,
+    "offset": 40
   },
   {
     "key": "session-1-4",
-    "text": "Carry a little of this awareness into your day.",
+    "text": "Take a little of this space into your day.",
     "phrases": [
-      "Carry a little of this awareness into your day."
+      "Take a little of this space into your day."
     ],
-    "pause_seconds": 1.5,
-    "offset": 50
+    "pause_seconds": 2.0,
+    "offset": 51
   },
   {
     "key": "session-3-0",
@@ -474,43 +471,42 @@
       "You may keep your eyes open.",
       "There is no need to change how you feel."
     ],
-    "pause_seconds": 1.5,
+    "pause_seconds": 2.0,
     "offset": 0
   },
   {
     "key": "session-3-1",
-    "text": "Notice something steady: the floor, your chair, or an object within view. Let attention rest there.",
+    "text": "Perhaps notice something steady. The floor beneath you. Your chair. Or an object within view. You can let attention rest there.",
     "phrases": [
-      "Notice something steady:",
-      "the floor,",
-      "your chair,",
-      "or an object within view.",
-      "Let attention rest there."
+      "Perhaps notice something steady.",
+      "The floor beneath you.",
+      "Your chair.",
+      "Or an object within view.",
+      "You can let attention rest there."
     ],
-    "pause_seconds": 1.5,
+    "pause_seconds": 2.0,
     "offset": 24
   },
   {
     "key": "session-3-2",
-    "text": "If thoughts arise, you can notice them without needing to finish them. Return to a sound or a point of contact.",
+    "text": "Thoughts may arise. You can notice them without needing to finish them. Perhaps return to a sound or a point of contact.",
     "phrases": [
-      "If thoughts arise,",
-      "you can notice them without needing to finish them.",
-      "Return to a sound or a point of contact."
+      "Thoughts may arise.",
+      "You can notice them without needing to finish them.",
+      "Perhaps return to a sound or a point of contact."
     ],
-    "pause_seconds": 1.5,
+    "pause_seconds": 2.0,
     "offset": 50
   },
   {
     "key": "session-3-3",
-    "text": "If it feels comfortable, notice breathing as it happens. There is no need to control it. Sounds are another place to rest attention.",
+    "text": "If it feels comfortable, notice your breathing as it happens. There is no need to control it. Sounds are another place to rest attention.",
     "phrases": [
-      "If it feels comfortable,",
-      "notice breathing as it happens.",
+      "If it feels comfortable, notice your breathing as it happens.",
       "There is no need to control it.",
       "Sounds are another place to rest attention."
     ],
-    "pause_seconds": 1.5,
+    "pause_seconds": 2.0,
     "offset": 82
   },
   {
@@ -519,18 +515,18 @@
     "phrases": [
       "Allow the next few moments to unfold in their own way."
     ],
-    "pause_seconds": 1.5,
+    "pause_seconds": 2.0,
     "offset": 114
   },
   {
     "key": "session-3-5",
-    "text": "Notice the space around you again. Move if you wish. Consider one gentle next step.",
+    "text": "Perhaps notice the space around you again. Move if you wish. Consider one gentle next step.",
     "phrases": [
-      "Notice the space around you again.",
+      "Perhaps notice the space around you again.",
       "Move if you wish.",
       "Consider one gentle next step."
     ],
-    "pause_seconds": 1.5,
+    "pause_seconds": 2.0,
     "offset": 148
   },
   {
@@ -539,19 +535,19 @@
     "phrases": [
       "Take this awareness into the rest of your day."
     ],
-    "pause_seconds": 1.5,
+    "pause_seconds": 2.0,
     "offset": 166
   },
   {
     "key": "session-5-0",
-    "text": "Welcome. Find a comfortable position, with eyes open or closed as you prefer. You can stop or change position at any time.",
+    "text": "Welcome. Find a position that feels comfortable. Your eyes can be open or closed. You can stop or change position at any time.",
     "phrases": [
       "Welcome.",
-      "Find a comfortable position,",
-      "with eyes open or closed as you prefer.",
+      "Find a position that feels comfortable.",
+      "Your eyes can be open or closed.",
       "You can stop or change position at any time."
     ],
-    "pause_seconds": 1.5,
+    "pause_seconds": 2.0,
     "offset": 0
   },
   {
@@ -561,7 +557,7 @@
       "Notice the contact between your body and what supports it.",
       "Let yourself be supported for this moment."
     ],
-    "pause_seconds": 1.5,
+    "pause_seconds": 2.0,
     "offset": 30
   },
   {
@@ -571,45 +567,43 @@
       "Listen to the sounds around you.",
       "There is no need to name them or make them disappear."
     ],
-    "pause_seconds": 1.5,
+    "pause_seconds": 2.0,
     "offset": 65
   },
   {
     "key": "session-5-3",
-    "text": "Thoughts may arrive: plans, memories, judgements. Notice a thought as a thought, and gently return to your surroundings.",
+    "text": "Thoughts may arrive. Plans for the day. Memories of the past. Perhaps a judgement. You can recognise a thought as a thought. And gently return to your surroundings.",
     "phrases": [
-      "Thoughts may arrive:",
-      "plans,",
-      "memories,",
-      "judgements.",
-      "Notice a thought as a thought,",
-      "and gently return to your surroundings."
+      "Thoughts may arrive.",
+      "Plans for the day.",
+      "Memories of the past.",
+      "Perhaps a judgement.",
+      "You can recognise a thought as a thought.",
+      "And gently return to your surroundings."
     ],
-    "pause_seconds": 1.5,
+    "pause_seconds": 2.0,
     "offset": 105
   },
   {
     "key": "session-5-4",
-    "text": "If a feeling is present, you do not have to analyse it. Make room only as much as is comfortable. If it is too much, return to the room or take a break.",
+    "text": "A feeling may be present. You do not have to analyse it. Make room only as much as is comfortable. If it feels too much, you can return to the room or take a break.",
     "phrases": [
-      "If a feeling is present,",
-      "you do not have to analyse it.",
+      "A feeling may be present.",
+      "You do not have to analyse it.",
       "Make room only as much as is comfortable.",
-      "If it is too much,",
-      "return to the room or take a break."
+      "If it feels too much, you can return to the room or take a break."
     ],
-    "pause_seconds": 1.5,
+    "pause_seconds": 2.0,
     "offset": 150
   },
   {
     "key": "session-5-5",
     "text": "For a little while, there is nothing you need to achieve. Let this be a quiet interval in your day.",
     "phrases": [
-      "For a little while,",
-      "there is nothing you need to achieve.",
+      "For a little while, there is nothing you need to achieve.",
       "Let this be a quiet interval in your day."
     ],
-    "pause_seconds": 1.5,
+    "pause_seconds": 2.0,
     "offset": 200
   },
   {
@@ -619,17 +613,17 @@
       "Begin to notice your surroundings again.",
       "Perhaps move your hands or feet."
     ],
-    "pause_seconds": 1.5,
+    "pause_seconds": 2.0,
     "offset": 250
   },
   {
     "key": "session-5-7",
-    "text": "As you leave, choose a small kindness for yourself or someone else.",
+    "text": "As you leave, perhaps choose a small kindness. For yourself or someone else.",
     "phrases": [
-      "As you leave,",
-      "choose a small kindness for yourself or someone else."
+      "As you leave, perhaps choose a small kindness.",
+      "For yourself or someone else."
     ],
-    "pause_seconds": 1.5,
+    "pause_seconds": 2.0,
     "offset": 280
   },
   {
@@ -640,84 +634,84 @@
       "Keep your eyes open if you prefer.",
       "Nothing needs to happen in a particular way."
     ],
-    "pause_seconds": 1.5,
+    "pause_seconds": 2.0,
     "offset": 0
   },
   {
     "key": "session-10-1",
-    "text": "Notice the ground or seat beneath you. Notice where your body meets something steady.",
+    "text": "Perhaps notice the ground or seat beneath you. Feel where your body meets something steady.",
     "phrases": [
-      "Notice the ground or seat beneath you.",
-      "Notice where your body meets something steady."
+      "Perhaps notice the ground or seat beneath you.",
+      "Feel where your body meets something steady."
     ],
-    "pause_seconds": 1.5,
+    "pause_seconds": 2.0,
     "offset": 35
   },
   {
     "key": "session-10-2",
-    "text": "Let a sound come into awareness, then pass out of it. There is no need to follow it.",
+    "text": "Let a sound come into awareness. And then pass out of it. There is no need to follow it.",
     "phrases": [
-      "Let a sound come into awareness,",
-      "then pass out of it.",
+      "Let a sound come into awareness.",
+      "And then pass out of it.",
       "There is no need to follow it."
     ],
-    "pause_seconds": 1.5,
+    "pause_seconds": 2.0,
     "offset": 80
   },
   {
     "key": "session-10-3",
-    "text": "If breathing is a comfortable anchor, notice its natural movement. Otherwise stay with the sounds or your feet.",
+    "text": "If breathing feels comfortable, notice its natural movement. Or stay with the sounds around you. Or the feeling of your feet.",
     "phrases": [
-      "If breathing is a comfortable anchor,",
-      "notice its natural movement.",
-      "Otherwise stay with the sounds or your feet."
+      "If breathing feels comfortable, notice its natural movement.",
+      "Or stay with the sounds around you.",
+      "Or the feeling of your feet."
     ],
-    "pause_seconds": 1.5,
+    "pause_seconds": 2.0,
     "offset": 135
   },
   {
     "key": "session-10-4",
-    "text": "A thought may appear. Recognise it gently, without treating it as an instruction. Allow attention to return.",
+    "text": "A thought may appear. You can recognise it gently without treating it as an instruction. Perhaps let attention return.",
     "phrases": [
       "A thought may appear.",
-      "Recognise it gently,",
-      "without treating it as an instruction.",
-      "Allow attention to return."
+      "You can recognise it gently without treating it as an instruction.",
+      "Perhaps let attention return."
     ],
-    "pause_seconds": 1.5,
+    "pause_seconds": 2.0,
     "offset": 200
   },
   {
     "key": "session-10-5",
-    "text": "Notice that sensations, sounds and thoughts can change. You do not need to hold them in place.",
+    "text": "Notice how things can change. A sensation. A sound. A thought. You do not need to hold them in place.",
     "phrases": [
-      "Notice that sensations,",
-      "sounds and thoughts can change.",
+      "Notice how things can change.",
+      "A sensation.",
+      "A sound.",
+      "A thought.",
       "You do not need to hold them in place."
     ],
-    "pause_seconds": 1.5,
+    "pause_seconds": 2.0,
     "offset": 275
   },
   {
     "key": "session-10-6",
-    "text": "If you are restless, that too can be noticed. You may move or end the practice whenever you need.",
+    "text": "Restlessness can be noticed too. You may move or end the practice whenever you need.",
     "phrases": [
-      "If you are restless,",
-      "that too can be noticed.",
+      "Restlessness can be noticed too.",
       "You may move or end the practice whenever you need."
     ],
-    "pause_seconds": 1.5,
+    "pause_seconds": 2.0,
     "offset": 350
   },
   {
     "key": "session-10-7",
-    "text": "Allow a longer interval of quiet. Nothing to achieve. Let attention settle where it feels comfortable.",
+    "text": "Allow a longer interval of quiet. There is nothing to achieve. Let attention settle where it feels comfortable.",
     "phrases": [
       "Allow a longer interval of quiet.",
-      "Nothing to achieve.",
+      "There is nothing to achieve.",
       "Let attention settle where it feels comfortable."
     ],
-    "pause_seconds": 1.5,
+    "pause_seconds": 2.0,
     "offset": 415
   },
   {
@@ -727,18 +721,18 @@
       "Return to the room around you.",
       "Notice its light and shapes."
     ],
-    "pause_seconds": 1.5,
+    "pause_seconds": 2.0,
     "offset": 520
   },
   {
     "key": "session-10-9",
-    "text": "Move gently when ready. Carry this practice into an ordinary activity, without needing to recreate any special feeling.",
+    "text": "Move gently when you feel ready. Carry this practice into an ordinary activity. There is no need to recreate any special feeling.",
     "phrases": [
-      "Move gently when ready.",
-      "Carry this practice into an ordinary activity,",
-      "without needing to recreate any special feeling."
+      "Move gently when you feel ready.",
+      "Carry this practice into an ordinary activity.",
+      "There is no need to recreate any special feeling."
     ],
-    "pause_seconds": 1.5,
+    "pause_seconds": 2.0,
     "offset": 565
   },
   {
@@ -748,11 +742,10 @@
       "Welcome.",
       "Choose a comfortable position.",
       "Keep your eyes open if helpful.",
-      "This is an invitation,",
-      "not a test.",
+      "This is an invitation, not a test.",
       "You can stop at any time."
     ],
-    "pause_seconds": 1.5,
+    "pause_seconds": 2.0,
     "offset": 0
   },
   {
@@ -762,7 +755,7 @@
       "Notice the places where you are supported.",
       "Feel the ground or the chair if that is comfortable."
     ],
-    "pause_seconds": 1.5,
+    "pause_seconds": 2.0,
     "offset": 40
   },
   {
@@ -772,30 +765,30 @@
       "Listen to a sound near you or far away.",
       "Let it arrive and change on its own."
     ],
-    "pause_seconds": 1.5,
+    "pause_seconds": 2.0,
     "offset": 95
   },
   {
     "key": "session-15-3",
-    "text": "Notice breathing if it feels natural, or continue with the sounds around you. Nothing needs to be forced.",
+    "text": "If it feels natural, you might notice your breathing. Or continue with the sounds around you. Nothing needs to be forced.",
     "phrases": [
-      "Notice breathing if it feels natural,",
-      "or continue with the sounds around you.",
+      "If it feels natural, you might notice your breathing.",
+      "Or continue with the sounds around you.",
       "Nothing needs to be forced."
     ],
-    "pause_seconds": 1.5,
+    "pause_seconds": 2.0,
     "offset": 160
   },
   {
     "key": "session-15-4",
-    "text": "When thoughts arise, you might notice their arrival. It is fine if you become absorbed in them. Returning is part of the practice.",
+    "text": "Thoughts may arise. You might notice their arrival. It is fine if you become absorbed in them. Returning is part of the practice.",
     "phrases": [
-      "When thoughts arise,",
-      "you might notice their arrival.",
+      "Thoughts may arise.",
+      "You might notice their arrival.",
       "It is fine if you become absorbed in them.",
       "Returning is part of the practice."
     ],
-    "pause_seconds": 1.5,
+    "pause_seconds": 2.0,
     "offset": 230
   },
   {
@@ -804,20 +797,19 @@
     "phrases": [
       "Allow attention to rest with something simple for a while."
     ],
-    "pause_seconds": 1.5,
+    "pause_seconds": 2.0,
     "offset": 310
   },
   {
     "key": "session-15-6",
-    "text": "If a feeling is present, meet it gently. If it feels overwhelming, look around or take a break. There is no obligation to stay with discomfort.",
+    "text": "A feeling may be present. You can meet it gently. If it feels overwhelming, you can look around or take a break. There is no obligation to stay with discomfort.",
     "phrases": [
-      "If a feeling is present,",
-      "meet it gently.",
-      "If it feels overwhelming,",
-      "look around or take a break.",
+      "A feeling may be present.",
+      "You can meet it gently.",
+      "If it feels overwhelming, you can look around or take a break.",
       "There is no obligation to stay with discomfort."
     ],
-    "pause_seconds": 1.5,
+    "pause_seconds": 2.0,
     "offset": 390
   },
   {
@@ -827,18 +819,17 @@
       "Consider offering yourself a quiet wish for kindness.",
       "You do not need to feel anything special."
     ],
-    "pause_seconds": 1.5,
+    "pause_seconds": 2.0,
     "offset": 470
   },
   {
     "key": "session-15-8",
     "text": "If you wish, extend that same wish to someone you care about. There is no need to picture anyone who feels unsafe to you.",
     "phrases": [
-      "If you wish,",
-      "extend that same wish to someone you care about.",
+      "If you wish, extend that same wish to someone you care about.",
       "There is no need to picture anyone who feels unsafe to you."
     ],
-    "pause_seconds": 1.5,
+    "pause_seconds": 2.0,
     "offset": 550
   },
   {
@@ -848,113 +839,110 @@
       "Let words fall away for a longer period of quiet.",
       "Rest attention wherever it feels steady."
     ],
-    "pause_seconds": 1.5,
+    "pause_seconds": 2.0,
     "offset": 630
   },
   {
     "key": "session-15-10",
-    "text": "Begin to notice the room again. Feel your feet, the light, or the sounds nearby.",
+    "text": "Begin to notice the room again. Perhaps feel your feet. Or notice the light. Or the sounds nearby.",
     "phrases": [
       "Begin to notice the room again.",
-      "Feel your feet,",
-      "the light,",
-      "or the sounds nearby."
+      "Perhaps feel your feet.",
+      "Or notice the light.",
+      "Or the sounds nearby."
     ],
-    "pause_seconds": 1.5,
+    "pause_seconds": 2.0,
     "offset": 785
   },
   {
     "key": "session-15-11",
     "text": "When you are ready, move gently. May this moment inform one kind action today.",
     "phrases": [
-      "When you are ready,",
-      "move gently.",
+      "When you are ready, move gently.",
       "May this moment inform one kind action today."
     ],
-    "pause_seconds": 1.5,
+    "pause_seconds": 2.0,
     "offset": 860
   },
   {
     "key": "session-30-0",
-    "text": "Welcome to this longer practice. Choose a comfortable, safe position. You can keep your eyes open, change position or stop at any point. There is no achievement to pursue.",
+    "text": "Welcome to this longer practice. Choose a comfortable and safe position. You can keep your eyes open. You can change position or stop at any point. There is no achievement to pursue.",
     "phrases": [
       "Welcome to this longer practice.",
-      "Choose a comfortable,",
-      "safe position.",
-      "You can keep your eyes open,",
-      "change position or stop at any point.",
+      "Choose a comfortable and safe position.",
+      "You can keep your eyes open.",
+      "You can change position or stop at any point.",
       "There is no achievement to pursue."
     ],
-    "pause_seconds": 1.5,
+    "pause_seconds": 2.0,
     "offset": 0
   },
   {
     "key": "session-30-1",
-    "text": "Notice the support beneath you. Feel a point of contact, or look at something steady nearby.",
+    "text": "Perhaps notice the support beneath you. Feel a point of contact. Or look at something steady nearby.",
     "phrases": [
-      "Notice the support beneath you.",
-      "Feel a point of contact,",
-      "or look at something steady nearby."
+      "Perhaps notice the support beneath you.",
+      "Feel a point of contact.",
+      "Or look at something steady nearby."
     ],
-    "pause_seconds": 1.5,
+    "pause_seconds": 2.0,
     "offset": 45
   },
   {
     "key": "session-30-2",
-    "text": "Listen to the sounds of this place. Notice their beginnings, changes and endings without needing to follow them.",
+    "text": "Listen to the sounds of this place. Notice how they begin. How they change. And how they fade, without needing to follow them.",
     "phrases": [
       "Listen to the sounds of this place.",
-      "Notice their beginnings,",
-      "changes and endings without needing to follow them."
+      "Notice how they begin.",
+      "How they change.",
+      "And how they fade, without needing to follow them."
     ],
-    "pause_seconds": 1.5,
+    "pause_seconds": 2.0,
     "offset": 110
   },
   {
     "key": "session-30-3",
-    "text": "If it feels comfortable, notice the breath as it moves naturally. Otherwise choose a sound or the ground as your anchor.",
+    "text": "If it feels comfortable, notice the breath as it moves naturally. Otherwise you might choose a sound or the ground as your anchor.",
     "phrases": [
-      "If it feels comfortable,",
-      "notice the breath as it moves naturally.",
-      "Otherwise choose a sound or the ground as your anchor."
+      "If it feels comfortable, notice the breath as it moves naturally.",
+      "Otherwise you might choose a sound or the ground as your anchor."
     ],
-    "pause_seconds": 1.5,
+    "pause_seconds": 2.0,
     "offset": 190
   },
   {
     "key": "session-30-4",
-    "text": "Attention may wander. When you notice, gently return. This is not a mistake or a measure of your progress.",
+    "text": "Attention may wander. When you notice, you can gently return. This is not a mistake or a measure of your progress.",
     "phrases": [
       "Attention may wander.",
-      "When you notice,",
-      "gently return.",
+      "When you notice, you can gently return.",
       "This is not a mistake or a measure of your progress."
     ],
-    "pause_seconds": 1.5,
+    "pause_seconds": 2.0,
     "offset": 280
   },
   {
     "key": "session-30-5",
-    "text": "Notice how the moment changes. A sound may fade, a sensation shift, a thought appear. Nothing needs to be held still.",
+    "text": "Notice how the moment changes. A sound may fade. A sensation may shift. A thought may appear. Nothing needs to be held still.",
     "phrases": [
       "Notice how the moment changes.",
-      "A sound may fade,",
-      "a sensation shift,",
-      "a thought appear.",
+      "A sound may fade.",
+      "A sensation may shift.",
+      "A thought may appear.",
       "Nothing needs to be held still."
     ],
-    "pause_seconds": 1.5,
+    "pause_seconds": 2.0,
     "offset": 370
   },
   {
     "key": "session-30-6",
-    "text": "We will leave some space for quiet. Choose a simple anchor, and return to it whenever you wish.",
+    "text": "We will leave some space for quiet. Choose a simple anchor. You can return to it whenever you wish.",
     "phrases": [
       "We will leave some space for quiet.",
-      "Choose a simple anchor,",
-      "and return to it whenever you wish."
+      "Choose a simple anchor.",
+      "You can return to it whenever you wish."
     ],
-    "pause_seconds": 1.5,
+    "pause_seconds": 2.0,
     "offset": 470
   },
   {
@@ -965,42 +953,40 @@
       "You can let that urge be present without obeying it.",
       "Move if needed."
     ],
-    "pause_seconds": 1.5,
+    "pause_seconds": 2.0,
     "offset": 650
   },
   {
     "key": "session-30-8",
-    "text": "If a difficult feeling arrives, you may acknowledge it without investigating it. If it becomes too much, look around, move or end the practice.",
+    "text": "A difficult feeling may arrive. You can acknowledge it without investigating it. If it becomes too much, look around. You can move or end the practice.",
     "phrases": [
-      "If a difficult feeling arrives,",
-      "you may acknowledge it without investigating it.",
-      "If it becomes too much,",
-      "look around,",
-      "move or end the practice."
+      "A difficult feeling may arrive.",
+      "You can acknowledge it without investigating it.",
+      "If it becomes too much, look around.",
+      "You can move or end the practice."
     ],
-    "pause_seconds": 1.5,
+    "pause_seconds": 2.0,
     "offset": 760
   },
   {
     "key": "session-30-9",
-    "text": "Consider a quiet wish for your own wellbeing. Not as a demand to feel better, but as a gesture of care.",
+    "text": "Consider a quiet wish for your own wellbeing. Not as a demand to feel better. Just as a gesture of care.",
     "phrases": [
       "Consider a quiet wish for your own wellbeing.",
-      "Not as a demand to feel better,",
-      "but as a gesture of care."
+      "Not as a demand to feel better.",
+      "Just as a gesture of care."
     ],
-    "pause_seconds": 1.5,
+    "pause_seconds": 2.0,
     "offset": 865
   },
   {
     "key": "session-30-10",
-    "text": "If you wish, extend that care to another person, or simply return to the sounds and sensations around you.",
+    "text": "If you wish, extend that care to another person. Or simply return to the sounds and sensations around you.",
     "phrases": [
-      "If you wish,",
-      "extend that care to another person,",
-      "or simply return to the sounds and sensations around you."
+      "If you wish, extend that care to another person.",
+      "Or simply return to the sounds and sensations around you."
     ],
-    "pause_seconds": 1.5,
+    "pause_seconds": 2.0,
     "offset": 980
   },
   {
@@ -1010,18 +996,17 @@
       "Allow another interval of silence.",
       "You need not create any special experience."
     ],
-    "pause_seconds": 1.5,
+    "pause_seconds": 2.0,
     "offset": 1100
   },
   {
     "key": "session-30-12",
-    "text": "Notice thoughts as they come and go, if that feels steady. Or stay with the ordinary world around you.",
+    "text": "If it feels steady, notice thoughts as they come and go. Or stay with the ordinary world around you.",
     "phrases": [
-      "Notice thoughts as they come and go,",
-      "if that feels steady.",
+      "If it feels steady, notice thoughts as they come and go.",
       "Or stay with the ordinary world around you."
     ],
-    "pause_seconds": 1.5,
+    "pause_seconds": 2.0,
     "offset": 1320
   },
   {
@@ -1031,7 +1016,7 @@
       "There is no need to keep this moment or make it last.",
       "Simply meet the next moment as it comes."
     ],
-    "pause_seconds": 1.5,
+    "pause_seconds": 2.0,
     "offset": 1435
   },
   {
@@ -1040,29 +1025,29 @@
     "phrases": [
       "Rest quietly for a little longer."
     ],
-    "pause_seconds": 1.5,
+    "pause_seconds": 2.0,
     "offset": 1540
   },
   {
     "key": "session-30-15",
-    "text": "Begin to return your attention to the room. Notice its shapes, sounds and the ground beneath you.",
+    "text": "Begin to return your attention to the room. Perhaps notice its shapes. The sounds nearby. And the ground beneath you.",
     "phrases": [
       "Begin to return your attention to the room.",
-      "Notice its shapes,",
-      "sounds and the ground beneath you."
+      "Perhaps notice its shapes.",
+      "The sounds nearby.",
+      "And the ground beneath you."
     ],
-    "pause_seconds": 1.5,
+    "pause_seconds": 2.0,
     "offset": 1690
   },
   {
     "key": "session-30-16",
-    "text": "Move gently when ready. Consider one kind, practical action to carry into the rest of your day.",
+    "text": "Move gently when ready. Consider one kind and practical action to carry into the rest of your day.",
     "phrases": [
       "Move gently when ready.",
-      "Consider one kind,",
-      "practical action to carry into the rest of your day."
+      "Consider one kind and practical action to carry into the rest of your day."
     ],
-    "pause_seconds": 1.5,
+    "pause_seconds": 2.0,
     "offset": 1760
   }
 ]
