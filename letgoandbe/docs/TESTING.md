@@ -1,0 +1,5 @@
+# Founding edition verification
+
+Passed: Node syntax checks, 6 automated mock server/content tests (disabled status, invalid requests, crisis response, rate limit, mocked model success/outage, content counts). Chromium desktop and mobile smoke checks using inlined copies of the actual HTML/CSS/JS because this environment blocked direct file and localhost navigation. Checked timer start/reset, emotional guidance, library search, written question fallback, conversation clearing, crisis message, daily rotation navigation, kindness action, and 390px viewport horizontal overflow. No JavaScript exceptions observed in the desktop run. The screenshots show the inlined static version, not a live website.
+
+Not yet tested: production Cloudflare deployment/configuration, browser file URL loading on your Mac, Firefox/Safari, assistive technology, full accessibility audit, real AI response quality, live Turnstile and real usage limits, public domain DNS, print output on your printer. Review all wording and content before public launch. Use staging first and keep live AI disabled until the safety checklist is complete.
