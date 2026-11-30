@@ -72,8 +72,12 @@ def main():
         from kokoro import KPipeline
         pipeline=KPipeline(lang_code='b',repo_id='hexgrad/Kokoro-82M')
         def source(c):
-            chunks=[np.asarray(audio,dtype=np.float32) for _,_,audio in pipeline(c['text'],voice='bm_lewis',speed=a.speed) if audio is not None]
-            if not chunks: raise ValueError('No audio for '+c['key'])
+            phrases=c.get('phrases') or [c['text']]; chunks=[]
+            for phrase in phrases:
+                part=[np.asarray(audio,dtype=np.float32) for _,_,audio in pipeline(phrase,voice='bm_lewis',speed=a.speed) if audio is not None]
+                if not part: raise ValueError('No audio for '+c['key'])
+                if chunks: chunks.append(np.zeros(round(RATE*c.get('pause_seconds',1.5)),dtype=np.float32))
+                chunks.append(fade(np.concatenate(part)))
             return np.concatenate(chunks)
     for k in chosen:build(k,g[k],source,a.output)
     print('Audition output only. Listen and review redistribution rights before --publish.')

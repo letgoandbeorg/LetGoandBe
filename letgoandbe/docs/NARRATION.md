@@ -18,3 +18,5 @@ Selected working narrator: UK Oliver (verify that the audition provider's label 
 
 ## v0.5 update
 Use the continuous recording workflow in `V0.5-RELEASE.md` rather than adding individual cue mappings for new narration. Approved first audition speed is 1.00x; 0.95x is an alternative. No neural recordings bundled yet.
+
+v0.5.5: each exported cue includes `phrases` and `pause_seconds: 1.5`. The Kokoro path assembles those phrases with explicit silence, rejecting any cue that exceeds the gap before the next cue. Start at 1.00x and audition 0.95x if helpful. For externally supplied clips, include the intended pauses within the cue. Never truncate speech to meet a cue deadline; revise wording or timestamps and regenerate the cue manifest. The new short sound-and-bell test files are not Oliver recordings.

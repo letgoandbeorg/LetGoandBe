@@ -12,3 +12,9 @@ window.MEDITATIONS={
 // Optional recorded clips: keys are e.g. guided-0, overwhelmed-0, session-5-0.
 // A maintainer can add authorised recordings here. Empty means local device voice only.
 window.RECORDED_CUES={};
+
+// Punctuation is an intentional resting place, not merely a speech-engine hint.
+window.narrationPhrases = function(text){
+  if(text==='Notice a sound, the light, or your feet on the ground.') return ['Notice a sound.','The light.','Or your feet on the ground.'];
+  return String(text).match(/[^.!?,;:]+[.!?,;:]*/g)?.map(x=>x.trim()).filter(Boolean)||[];
+};

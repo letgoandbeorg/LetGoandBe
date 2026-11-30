@@ -38,3 +38,6 @@
 .session-focus #meditate .timer-box{max-width:none;width:100%;margin:auto}
 .session-focus #meditate .studio{margin-bottom:1rem}
 .session-focus #meditate .session-panel{margin-top:1rem}
+
+/* Preserve intentional line breaks in guided cues. */
+#timer-message,#med-message,#med-transcript li{white-space:pre-line;}
