@@ -1,0 +1,3 @@
+// For a maintainer: node tools/export-narration.mjs > narration-cues.json
+// This only exports original text, never calls an API or generates audio.
+import fs from 'node:fs';import vm from 'node:vm';const c={};c.window=c;vm.createContext(c);vm.runInContext(fs.readFileSync(new URL('../public/meditations.js',import.meta.url),'utf8'),c);const result=[];for(const [key,lines] of Object.entries(c.MINUTE_SCRIPTS))lines.forEach((text,i)=>result.push({key:`${key}-${i}`,text,offset:[0,12,24,38,50][i]}));for(const [minutes,session] of Object.entries(c.MEDITATIONS))session.cues.forEach(([offset,text],i)=>result.push({key:`session-${minutes}-${i}`,text,offset}));console.log(JSON.stringify(result,null,2));

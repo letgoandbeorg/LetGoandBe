@@ -1,0 +1,522 @@
+[
+  {
+    "key": "guided-0",
+    "text": "Arrive as you are. There is nothing to achieve.",
+    "offset": 0
+  },
+  {
+    "key": "guided-1",
+    "text": "Notice a sound, the light, or your feet on the ground.",
+    "offset": 12
+  },
+  {
+    "key": "guided-2",
+    "text": "If a thought appears, notice it. You need not follow it.",
+    "offset": 24
+  },
+  {
+    "key": "guided-3",
+    "text": "Allow this moment to be as it is.",
+    "offset": 38
+  },
+  {
+    "key": "guided-4",
+    "text": "Carry a little of this awareness into your day.",
+    "offset": 50
+  },
+  {
+    "key": "overwhelmed-0",
+    "text": "You need not attend to everything at once.",
+    "offset": 0
+  },
+  {
+    "key": "overwhelmed-1",
+    "text": "Notice one steady thing around you.",
+    "offset": 12
+  },
+  {
+    "key": "overwhelmed-2",
+    "text": "Let other demands wait for this moment, if you can.",
+    "offset": 24
+  },
+  {
+    "key": "overwhelmed-3",
+    "text": "There is room for one small step, not everything.",
+    "offset": 38
+  },
+  {
+    "key": "overwhelmed-4",
+    "text": "Choose one kind thing to do next.",
+    "offset": 50
+  },
+  {
+    "key": "overthinking-0",
+    "text": "Thoughts can be here without needing an answer.",
+    "offset": 0
+  },
+  {
+    "key": "overthinking-1",
+    "text": "Notice the space around you, or a sound nearby.",
+    "offset": 12
+  },
+  {
+    "key": "overthinking-2",
+    "text": "When a thought comes, gently return to what you notice.",
+    "offset": 24
+  },
+  {
+    "key": "overthinking-3",
+    "text": "Nothing needs to be solved in this minute.",
+    "offset": 38
+  },
+  {
+    "key": "overthinking-4",
+    "text": "Take that space into your next activity.",
+    "offset": 50
+  },
+  {
+    "key": "anxious-0",
+    "text": "Keep your eyes open if that feels better.",
+    "offset": 0
+  },
+  {
+    "key": "anxious-1",
+    "text": "Find a colour or a steady object nearby.",
+    "offset": 12
+  },
+  {
+    "key": "anxious-2",
+    "text": "Feel the support beneath you, if comfortable.",
+    "offset": 24
+  },
+  {
+    "key": "anxious-3",
+    "text": "You can stop or move whenever you need.",
+    "offset": 38
+  },
+  {
+    "key": "anxious-4",
+    "text": "Consider reaching out if you need support.",
+    "offset": 50
+  },
+  {
+    "key": "lonely-0",
+    "text": "There is room for how you feel today.",
+    "offset": 0
+  },
+  {
+    "key": "lonely-1",
+    "text": "Notice the ordinary world around you.",
+    "offset": 12
+  },
+  {
+    "key": "lonely-2",
+    "text": "You do not need to force yourself to feel differently.",
+    "offset": 24
+  },
+  {
+    "key": "lonely-3",
+    "text": "Consider someone you might safely connect with.",
+    "offset": 38
+  },
+  {
+    "key": "lonely-4",
+    "text": "A small hello can be a beginning.",
+    "offset": 50
+  },
+  {
+    "key": "grief-0",
+    "text": "You do not have to make sense of your sadness.",
+    "offset": 0
+  },
+  {
+    "key": "grief-1",
+    "text": "Look around and notice something steady.",
+    "offset": 12
+  },
+  {
+    "key": "grief-2",
+    "text": "Let feelings be present only as much as feels manageable.",
+    "offset": 24
+  },
+  {
+    "key": "grief-3",
+    "text": "You are allowed to seek comfort and company.",
+    "offset": 38
+  },
+  {
+    "key": "grief-4",
+    "text": "Give yourself some kindness as you leave.",
+    "offset": 50
+  },
+  {
+    "key": "powerless-0",
+    "text": "Not everything is yours to resolve.",
+    "offset": 0
+  },
+  {
+    "key": "powerless-1",
+    "text": "Notice something within your immediate reach.",
+    "offset": 12
+  },
+  {
+    "key": "powerless-2",
+    "text": "Consider one thing you could influence today.",
+    "offset": 24
+  },
+  {
+    "key": "powerless-3",
+    "text": "Let the rest remain unresolved for this minute.",
+    "offset": 38
+  },
+  {
+    "key": "powerless-4",
+    "text": "A small compassionate action still matters.",
+    "offset": 50
+  },
+  {
+    "key": "tired-0",
+    "text": "There is no need to perform or achieve here.",
+    "offset": 0
+  },
+  {
+    "key": "tired-1",
+    "text": "Notice a texture or the temperature around you.",
+    "offset": 12
+  },
+  {
+    "key": "tired-2",
+    "text": "You can move, rest, or simply sit as you are.",
+    "offset": 24
+  },
+  {
+    "key": "tired-3",
+    "text": "No particular feeling is required.",
+    "offset": 38
+  },
+  {
+    "key": "tired-4",
+    "text": "Consider what would support you next.",
+    "offset": 50
+  },
+  {
+    "key": "peace-0",
+    "text": "Take this moment just as it comes.",
+    "offset": 0
+  },
+  {
+    "key": "peace-1",
+    "text": "Notice a sound or the light around you.",
+    "offset": 12
+  },
+  {
+    "key": "peace-2",
+    "text": "Let attention settle wherever it feels comfortable.",
+    "offset": 24
+  },
+  {
+    "key": "peace-3",
+    "text": "There is nothing more you need from this minute.",
+    "offset": 38
+  },
+  {
+    "key": "peace-4",
+    "text": "Return gently to the rest of your day.",
+    "offset": 50
+  },
+  {
+    "key": "session-1-0",
+    "text": "Arrive as you are. There is nothing to achieve.",
+    "offset": 0
+  },
+  {
+    "key": "session-1-1",
+    "text": "Notice a sound, the light, or your feet on the ground.",
+    "offset": 12
+  },
+  {
+    "key": "session-1-2",
+    "text": "If a thought appears, notice it. You need not follow it.",
+    "offset": 24
+  },
+  {
+    "key": "session-1-3",
+    "text": "Allow this moment to be as it is.",
+    "offset": 38
+  },
+  {
+    "key": "session-1-4",
+    "text": "Carry a little of this awareness into your day.",
+    "offset": 50
+  },
+  {
+    "key": "session-3-0",
+    "text": "Find a position that feels comfortable. You may keep your eyes open. There is no need to change how you feel.",
+    "offset": 0
+  },
+  {
+    "key": "session-3-1",
+    "text": "Notice something steady: the floor, your chair, or an object within view. Let attention rest there.",
+    "offset": 24
+  },
+  {
+    "key": "session-3-2",
+    "text": "If thoughts arise, you can notice them without needing to finish them. Return to a sound or a point of contact.",
+    "offset": 50
+  },
+  {
+    "key": "session-3-3",
+    "text": "If it feels comfortable, notice breathing as it happens. There is no need to control it. Sounds are another place to rest attention.",
+    "offset": 82
+  },
+  {
+    "key": "session-3-4",
+    "text": "Allow the next few moments to unfold in their own way.",
+    "offset": 114
+  },
+  {
+    "key": "session-3-5",
+    "text": "Notice the space around you again. Move if you wish. Consider one gentle next step.",
+    "offset": 148
+  },
+  {
+    "key": "session-3-6",
+    "text": "Take this awareness into the rest of your day.",
+    "offset": 166
+  },
+  {
+    "key": "session-5-0",
+    "text": "Welcome. Find a comfortable position, with eyes open or closed as you prefer. You can stop or change position at any time.",
+    "offset": 0
+  },
+  {
+    "key": "session-5-1",
+    "text": "Notice the contact between your body and what supports it. Let yourself be supported for this moment.",
+    "offset": 30
+  },
+  {
+    "key": "session-5-2",
+    "text": "Listen to the sounds around you. There is no need to name them or make them disappear.",
+    "offset": 65
+  },
+  {
+    "key": "session-5-3",
+    "text": "Thoughts may arrive: plans, memories, judgements. Notice a thought as a thought, and gently return to your surroundings.",
+    "offset": 105
+  },
+  {
+    "key": "session-5-4",
+    "text": "If a feeling is present, you do not have to analyse it. Make room only as much as is comfortable. If it is too much, return to the room or take a break.",
+    "offset": 150
+  },
+  {
+    "key": "session-5-5",
+    "text": "For a little while, there is nothing you need to achieve. Let this be a quiet interval in your day.",
+    "offset": 200
+  },
+  {
+    "key": "session-5-6",
+    "text": "Begin to notice your surroundings again. Perhaps move your hands or feet.",
+    "offset": 250
+  },
+  {
+    "key": "session-5-7",
+    "text": "As you leave, choose a small kindness for yourself or someone else.",
+    "offset": 280
+  },
+  {
+    "key": "session-10-0",
+    "text": "Find a place where you can be comfortable and safe. Keep your eyes open if you prefer. Nothing needs to happen in a particular way.",
+    "offset": 0
+  },
+  {
+    "key": "session-10-1",
+    "text": "Notice the ground or seat beneath you. Notice where your body meets something steady.",
+    "offset": 35
+  },
+  {
+    "key": "session-10-2",
+    "text": "Let a sound come into awareness, then pass out of it. There is no need to follow it.",
+    "offset": 80
+  },
+  {
+    "key": "session-10-3",
+    "text": "If breathing is a comfortable anchor, notice its natural movement. Otherwise stay with the sounds or your feet.",
+    "offset": 135
+  },
+  {
+    "key": "session-10-4",
+    "text": "A thought may appear. Recognise it gently, without treating it as an instruction. Allow attention to return.",
+    "offset": 200
+  },
+  {
+    "key": "session-10-5",
+    "text": "Notice that sensations, sounds and thoughts can change. You do not need to hold them in place.",
+    "offset": 275
+  },
+  {
+    "key": "session-10-6",
+    "text": "If you are restless, that too can be noticed. You may move or end the practice whenever you need.",
+    "offset": 350
+  },
+  {
+    "key": "session-10-7",
+    "text": "Allow a longer interval of quiet. Nothing to achieve. Let attention settle where it feels comfortable.",
+    "offset": 415
+  },
+  {
+    "key": "session-10-8",
+    "text": "Return to the room around you. Notice its light and shapes.",
+    "offset": 520
+  },
+  {
+    "key": "session-10-9",
+    "text": "Move gently when ready. Carry this practice into an ordinary activity, without needing to recreate any special feeling.",
+    "offset": 565
+  },
+  {
+    "key": "session-15-0",
+    "text": "Welcome. Choose a comfortable position. Keep your eyes open if helpful. This is an invitation, not a test. You can stop at any time.",
+    "offset": 0
+  },
+  {
+    "key": "session-15-1",
+    "text": "Notice the places where you are supported. Feel the ground or the chair if that is comfortable.",
+    "offset": 40
+  },
+  {
+    "key": "session-15-2",
+    "text": "Listen to a sound near you or far away. Let it arrive and change on its own.",
+    "offset": 95
+  },
+  {
+    "key": "session-15-3",
+    "text": "Notice breathing if it feels natural, or continue with the sounds around you. Nothing needs to be forced.",
+    "offset": 160
+  },
+  {
+    "key": "session-15-4",
+    "text": "When thoughts arise, you might notice their arrival. It is fine if you become absorbed in them. Returning is part of the practice.",
+    "offset": 230
+  },
+  {
+    "key": "session-15-5",
+    "text": "Allow attention to rest with something simple for a while.",
+    "offset": 310
+  },
+  {
+    "key": "session-15-6",
+    "text": "If a feeling is present, meet it gently. If it feels overwhelming, look around or take a break. There is no obligation to stay with discomfort.",
+    "offset": 390
+  },
+  {
+    "key": "session-15-7",
+    "text": "Consider offering yourself a quiet wish for kindness. You do not need to feel anything special.",
+    "offset": 470
+  },
+  {
+    "key": "session-15-8",
+    "text": "If you wish, extend that same wish to someone you care about. There is no need to picture anyone who feels unsafe to you.",
+    "offset": 550
+  },
+  {
+    "key": "session-15-9",
+    "text": "Let words fall away for a longer period of quiet. Rest attention wherever it feels steady.",
+    "offset": 630
+  },
+  {
+    "key": "session-15-10",
+    "text": "Begin to notice the room again. Feel your feet, the light, or the sounds nearby.",
+    "offset": 785
+  },
+  {
+    "key": "session-15-11",
+    "text": "When you are ready, move gently. May this moment inform one kind action today.",
+    "offset": 860
+  },
+  {
+    "key": "session-30-0",
+    "text": "Welcome to this longer practice. Choose a comfortable, safe position. You can keep your eyes open, change position or stop at any point. There is no achievement to pursue.",
+    "offset": 0
+  },
+  {
+    "key": "session-30-1",
+    "text": "Notice the support beneath you. Feel a point of contact, or look at something steady nearby.",
+    "offset": 45
+  },
+  {
+    "key": "session-30-2",
+    "text": "Listen to the sounds of this place. Notice their beginnings, changes and endings without needing to follow them.",
+    "offset": 110
+  },
+  {
+    "key": "session-30-3",
+    "text": "If it feels comfortable, notice the breath as it moves naturally. Otherwise choose a sound or the ground as your anchor.",
+    "offset": 190
+  },
+  {
+    "key": "session-30-4",
+    "text": "Attention may wander. When you notice, gently return. This is not a mistake or a measure of your progress.",
+    "offset": 280
+  },
+  {
+    "key": "session-30-5",
+    "text": "Notice how the moment changes. A sound may fade, a sensation shift, a thought appear. Nothing needs to be held still.",
+    "offset": 370
+  },
+  {
+    "key": "session-30-6",
+    "text": "We will leave some space for quiet. Choose a simple anchor, and return to it whenever you wish.",
+    "offset": 470
+  },
+  {
+    "key": "session-30-7",
+    "text": "Notice any urge to hurry or to achieve a particular feeling. You can let that urge be present without obeying it. Move if needed.",
+    "offset": 650
+  },
+  {
+    "key": "session-30-8",
+    "text": "If a difficult feeling arrives, you may acknowledge it without investigating it. If it becomes too much, look around, move or end the practice.",
+    "offset": 760
+  },
+  {
+    "key": "session-30-9",
+    "text": "Consider a quiet wish for your own wellbeing. Not as a demand to feel better, but as a gesture of care.",
+    "offset": 865
+  },
+  {
+    "key": "session-30-10",
+    "text": "If you wish, extend that care to another person, or simply return to the sounds and sensations around you.",
+    "offset": 980
+  },
+  {
+    "key": "session-30-11",
+    "text": "Allow another interval of silence. You need not create any special experience.",
+    "offset": 1100
+  },
+  {
+    "key": "session-30-12",
+    "text": "Notice thoughts as they come and go, if that feels steady. Or stay with the ordinary world around you.",
+    "offset": 1320
+  },
+  {
+    "key": "session-30-13",
+    "text": "There is no need to keep this moment or make it last. Simply meet the next moment as it comes.",
+    "offset": 1435
+  },
+  {
+    "key": "session-30-14",
+    "text": "Rest quietly for a little longer.",
+    "offset": 1540
+  },
+  {
+    "key": "session-30-15",
+    "text": "Begin to return your attention to the room. Notice its shapes, sounds and the ground beneath you.",
+    "offset": 1690
+  },
+  {
+    "key": "session-30-16",
+    "text": "Move gently when ready. Consider one kind, practical action to carry into the rest of your day.",
+    "offset": 1760
+  }
+]
