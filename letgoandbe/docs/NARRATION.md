@@ -15,3 +15,6 @@ The new `chime.wav` is an original digitally synthesised resonant tone; no exter
 
 ## v0.4 voice decision
 Selected working narrator: UK Oliver (verify that the audition provider's label matches the actual Kokoro voice ID before batch generation). Start at 0.95x, natural pitch, review one approved 60-second session first. This release has no generated Oliver audio and keeps device narration as an explicitly temporary option. The five soundscape MP3s are original procedural synthesis, not real nature recordings or vocal chants; tools/make-sounds.py regenerates them. No third-party audio samples or live AI calls were used. Audition on headphones and phone. Full continuous timed tracks and locked-screen testing remain required; a soundscape may continue while the screen is locked, but the timer cannot guarantee stopping it or playing a chime while the OS suspends the page.
+
+## v0.5 update
+Use the continuous recording workflow in `V0.5-RELEASE.md` rather than adding individual cue mappings for new narration. Approved first audition speed is 1.00x; 0.95x is an alternative. No neural recordings bundled yet.

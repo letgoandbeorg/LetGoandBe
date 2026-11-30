@@ -15,3 +15,26 @@
 
 /* v0.4 — quiet destinations and immersive scenes */
 .rooms .hub-card{min-height:165px;display:flex;flex-direction:column;justify-content:center}.rooms .hub-card h3{font-size:clamp(2rem,5vw,3rem);margin:.2rem 0}.rooms .room-be{background:var(--sage);}.studio{width:100%;text-align:left;margin:0 0 1.2rem}.sanctuary-scene{width:100%;height:auto;display:block;aspect-ratio:16/9;border-radius:18px;margin:.8rem 0;overflow:hidden}.visual-phase{text-align:center;min-height:1.5em;font-family:Georgia,serif}.studio details{margin:.5rem 0}.studio input[type=range]{width:100%}.dock a{min-width:0;flex:1}.dock a span{display:block} @media(max-width:420px){.dock a{font-size:11px;padding-inline:3px}.rooms .hub-card{min-height:135px}.studio{max-width:100%}}
+/* v0.4.1: distinct meditation panels and balanced home destinations */
+.rooms.hub-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(12px,2vw,24px)}
+.rooms .hub-card{min-width:0;align-items:center;text-align:center;padding:clamp(16px,3vw,34px);min-height:220px}
+.rooms .hub-card p{margin-bottom:.8em}.rooms .hub-icon{width:56px;height:56px;display:block;margin:0 auto 10px;color:var(--muted)}
+.rooms .hub-icon svg,.dock a span svg{display:block;width:100%;height:100%}.dock a span svg{width:23px;height:23px;margin:auto}
+#meditate{grid-template-columns:minmax(0,1fr) minmax(0,1fr);align-items:start;gap:clamp(20px,4vw,56px)}
+#meditate>div{min-width:0}#meditate .studio{margin:0 0 24px;padding:clamp(14px,2vw,22px);border:1px solid var(--line);background:var(--paper);border-radius:20px}
+#meditate .studio>label:first-child{margin-top:0}#meditate .studio>p:last-child{margin-bottom:0}#meditate .sanctuary-scene{margin:14px 0 8px}
+#meditate .session-panel{background:var(--paper);border:1px solid var(--line);border-radius:20px;padding:24px 16px 26px;text-align:center}
+#meditate .session-label{margin:0 0 16px}#meditate .timer-ring{margin:0 auto 18px;width:clamp(155px,52vw,205px);height:auto;aspect-ratio:1}#meditate .timer-ring>div{background:var(--paper)}
+#meditate .med-message{min-height:0;margin:0 auto 20px}#meditate .timer-controls{gap:12px}#meditate .timer-controls button{min-width:100px}
+@media(max-width:800px){#meditate{grid-template-columns:minmax(0,1fr);gap:28px}#meditate .studio{margin-bottom:24px}.rooms .hub-card{min-height:175px;padding:14px 10px}.rooms .hub-card h3{font-size:clamp(1.45rem,5.4vw,2.3rem)}.rooms .hub-card p{font-size:.8rem}.rooms .card-link{font-size:.72rem}.rooms .hub-icon{width:44px;height:44px}}
+
+/* v0.5 optional distraction-free session view */
+.session-display-tools,.session-preferences{display:flex;flex-wrap:wrap;gap:.6rem;justify-content:center;margin:.75rem 0}
+.session-preferences p{flex-basis:100%;margin:0;text-align:center}
+.session-display-tools .button,.session-preferences .button{font-size:.85rem;padding:.55rem .8rem;min-height:44px}
+#meditate.clock-hidden #med-ring{display:none}
+.session-focus header,.session-focus .dock,.session-focus footer,.session-focus #meditate>div:first-child,.session-focus #meditate .studio>label,.session-focus #meditate .studio>select,.session-focus #meditate .studio>details,.session-focus #meditate .studio>.session-preferences,.session-focus #meditate .studio>p.small{display:none!important}
+.session-focus #meditate{display:block;max-width:850px;margin:0 auto;padding:1rem}
+.session-focus #meditate .timer-box{max-width:none;width:100%;margin:auto}
+.session-focus #meditate .studio{margin-bottom:1rem}
+.session-focus #meditate .session-panel{margin-top:1rem}

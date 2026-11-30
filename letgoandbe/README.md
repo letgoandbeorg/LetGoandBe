@@ -1,11 +1,11 @@
-# Let Go & Be — founding edition 0.4
+# Let Go & Be — founding edition 0.5
 
 More Life. Less Noise. A sanctuary in an increasingly noisy world. Powered by MONK . AI.
 
 ## Updating the already deployed site
 
-1. Keep the v0.3.1 ZIP and its Git commit. Extract this ZIP into a separate local folder. For a local preview open `letgoandbe/public/index.html` in a browser (not a file preview app). Audio, offline installation and local storage may behave differently when opened as a file.
-2. Open the EXISTING GitHub repository, main branch. **Click into the existing `letgoandbe` directory that Cloudflare uses as its build root**. The browser URL should end in `/tree/main/letgoandbe` if that is the exact directory name. Confirm you see `public`, `src`, `docs`, `tests`, `package.json`, `wrangler.jsonc` there. If the actual directory name differs, use the exact current directory. Do not upload at the repository root or make a new version folder. In that folder click Add file > Upload files. In Finder open the extracted inner `letgoandbe` folder and drag its **contents** into that upload page, not the enclosing folder or ZIP. Verify the paths shown before committing. No secrets in GitHub. Commit `v0.4 - Personal Sanctuary and protected AI pilot` to main. GitHub preserves version history.
+1. Keep the currently deployed ZIP and its Git commit. Extract this ZIP into a separate local folder. For a local preview open `letgoandbe/public/index.html` in a browser (not a file preview app). Audio, offline installation and local storage may behave differently when opened as a file.
+2. Open the EXISTING GitHub repository, main branch. **Click into the existing `letgoandbe` directory that Cloudflare uses as its build root**. The browser URL should end in `/tree/main/letgoandbe` if that is the exact directory name. Confirm you see `public`, `src`, `docs`, `tests`, `package.json`, `wrangler.jsonc` there. If the actual directory name differs, use the exact current directory. Do not upload at the repository root or make a new version folder. In that folder click Add file > Upload files. In Finder open the extracted inner `letgoandbe` folder and drag its **contents** into that upload page, not the enclosing folder or ZIP. Verify the paths shown before committing. No secrets in GitHub. Commit `v0.5 - Voice of the Sanctuary audio-ready draft` to main. GitHub preserves version history.
 3. Leave the working Cloudflare repository, branch, **root directory `letgoandbe`**, build command and deploy command unchanged. The existing deployment succeeded using `npx wrangler deploy --config ./wrangler.jsonc`; there is no reason to change it. Keep Workers Free. Cloudflare should build automatically after the commit. Check successful deployment and open https://letgoandbe.org. If an old installed PWA still appears, close its tabs/app and reopen after the new worker installs. Test using a fresh private browser window too.
 4. Try the Meditation Space, day/night appearance, voice preview, Test chime, journal save/export/delete, influence exercise, and the written AI fallback. Do not activate production AI yet. `https://letgoandbe.org/api/status` should report disabled. Follow `docs/AI-AND-SAFETY.md` for the separate protected staging pilot when ready. Do not edit the source to turn it on. The root for staging must match the existing nested directory too. Production AI is deliberately disabled; do not add staging credentials to production. A new free-plan SQLite Durable Object migration is included; verify deploy logs.
 5. Read `docs/NARRATION.md` for the one-time recording workflow and `docs/narration-cues.json` for every recording cue. The current version uses device voices, not a verified natural neural voice; the bell and five original synthetic soundscapes are bundled; natural voice recordings are not.
@@ -28,3 +28,9 @@ Requests a screen wake lock during active meditation, releases it on pause/reset
 
 ## v0.4
 See docs/MIDDLE-WAY.md for the proposed funding approach and docs/AI-AND-SAFETY.md for the protected pilot. No live AI, memberships or microphone features activated. Journal is one saved text in browser storage only, unencrypted; save is explicit and export/delete supported. No journal content intentionally included in model requests. The reflection wizard holds optional answers in page memory only. Do not use sensitive personal details in testing.
+
+## v0.4.1 — visual refinement
+Balanced home grid, simple empty speech-bubble mark, separate meditation scene and timer panels. Existing audio and AI configuration unchanged. MONK AUM replacement awaits a licensed vocal source and listening approval; target loop is 10 seconds of chant including reverb, 5 seconds of silence.
+
+## v0.5 — audio-ready draft
+See `docs/V0.5-RELEASE.md` for new controls, audio production commands, explicit release limitations and testing. Natural Oliver tracks and vocal AUM remain pending approval; live AI remains off.
