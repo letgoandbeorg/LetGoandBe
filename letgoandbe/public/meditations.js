@@ -18,3 +18,6 @@ window.narrationPhrases = function(text){
   if(text==='Notice a sound, the light, or your feet on the ground.') return ['Notice a sound.','The light.','Or your feet on the ground.'];
   return String(text).match(/[^.!?,;:]+[.!?,;:]*/g)?.map(x=>x.trim()).filter(Boolean)||[];
 };
+
+// Missed timer bells are never replayed on foreground catch-up.
+window.shouldPlayClosingChime=({caughtUp,hidden,lateMs})=>!caughtUp&&!hidden&&Number.isFinite(lateMs)&&lateMs>=0&&lateMs<=1500;

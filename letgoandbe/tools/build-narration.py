@@ -43,7 +43,7 @@ def build(group, cues, source, out):
     print(f'{group}: {seconds}s plus optional closing bell')
 
 def main():
-    p=argparse.ArgumentParser(description=__doc__);p.add_argument('--group',default='guided');p.add_argument('--speed',type=float,default=1.0);p.add_argument('--clips',type=pathlib.Path,help='Use existing reviewed WAV/MP3 files named by cue key instead of generating');p.add_argument('--output',type=pathlib.Path,default=ROOT/'audio-auditions');p.add_argument('--publish',action='store_true',help='Publish existing audition files only, after listening and checking rights; no generation');a=p.parse_args()
+    p=argparse.ArgumentParser(description=__doc__);p.add_argument('--group',default='guided');p.add_argument('--speed',type=float,default=1.0);p.add_argument('--clips',type=pathlib.Path,help='Use existing reviewed WAV/MP3 files named by cue key instead of generating');p.add_argument('--phrase-clips',type=pathlib.Path,help='Use reviewed external clips named cue-key-p01.wav, p02.wav etc; insert explicit pauses');p.add_argument('--output',type=pathlib.Path,default=ROOT/'audio-auditions');p.add_argument('--publish',action='store_true',help='Publish existing audition files only, after listening and checking rights; no generation');a=p.parse_args()
     g=groups(); chosen=list(g) if a.group=='all' else [a.group]
     if any(k not in g for k in chosen):p.error('Unknown group. Available: '+', '.join(g))
     if not .75<=a.speed<=1.15:p.error('Speed outside supported audition range')
@@ -62,7 +62,18 @@ def main():
         if 'guided' in manifest: manifest['preview']={'plain':manifest['guided']['plain']}
         manifest_path.write_text('// Reviewed bundled continuous recordings only.\nwindow.SANCTUARY_RECORDINGS = '+json.dumps(manifest,indent=2)+';\n')
         print('Published selected reviewed files. Update service worker cache revision before deploying.');return
-    if a.clips:
+    if a.clips and a.phrase_clips: p.error('Choose cue clips OR phrase clips')
+    if a.phrase_clips:
+        def source(c):
+            parts=[]
+            for i,phrase in enumerate(c['phrases'],1):
+                stem=f"{c['key']}-p{i:02d}"
+                path=next((a.phrase_clips/(stem+ext) for ext in ('.wav','.mp3') if (a.phrase_clips/(stem+ext)).is_file()),None)
+                if path is None: raise FileNotFoundError(stem)
+                if parts: parts.append(np.zeros(round(RATE*c.get('pause_seconds',1.5)),dtype=np.float32))
+                parts.append(fade(decode(path)))
+            return np.concatenate(parts)
+    elif a.clips:
         def source(c):
             for ext in ('.wav','.mp3'):
                 path=a.clips/(c['key']+ext)
