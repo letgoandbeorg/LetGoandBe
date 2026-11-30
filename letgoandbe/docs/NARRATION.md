@@ -10,3 +10,8 @@ Version 0.3 improves device narration (choose a local voice, preview, slower rat
 4. Review in a staging copy first: real phones and desktops, speakers and headphones, timer pause/reset, screen visibility, cue durations, voice and chime volumes. Only publish after review. No claim that a voice or meditation can guarantee relaxation, enlightenment or healing.
 
 The new `chime.wav` is an original digitally synthesised resonant tone; no external sound library used. Browser autoplay and device volume can still prevent audio. Keep the page visible and awake for reliable timer operation; use Test chime before practice.
+
+0.3.1: a wake lock is requested while a timer runs. For genuine locked-screen guided meditation, assemble each complete recording, with silence and bell, into a single media track and use an HTML audio element. Test on target devices; background playback is OS/browser dependent.
+
+## v0.4 voice decision
+Selected working narrator: UK Oliver (verify that the audition provider's label matches the actual Kokoro voice ID before batch generation). Start at 0.95x, natural pitch, review one approved 60-second session first. This release has no generated Oliver audio and keeps device narration as an explicitly temporary option. The five soundscape MP3s are original procedural synthesis, not real nature recordings or vocal chants; tools/make-sounds.py regenerates them. No third-party audio samples or live AI calls were used. Audition on headphones and phone. Full continuous timed tracks and locked-screen testing remain required; a soundscape may continue while the screen is locked, but the timer cannot guarantee stopping it or playing a chime while the OS suspends the page.

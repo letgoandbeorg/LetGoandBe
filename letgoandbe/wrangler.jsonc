@@ -44,7 +44,8 @@
         "binding": "AI"
       },
       "vars": {
-        "AI_MODEL": "@cf/meta/llama-3.1-8b-instruct-fp8"
+        "AI_MODEL": "@cf/meta/llama-3.1-8b-instruct-fp8",
+        "PILOT_ONLY": "true"
       },
       "ratelimits": [
         {
@@ -59,7 +60,31 @@
       "observability": {
         "enabled": false
       },
-      "preview_urls": false
+      "preview_urls": false,
+      "durable_objects": {
+        "bindings": [
+          {
+            "name": "DAILY_QUOTA",
+            "class_name": "DailyQuota"
+          }
+        ]
+      }
     }
-  }
+  },
+  "durable_objects": {
+    "bindings": [
+      {
+        "name": "DAILY_QUOTA",
+        "class_name": "DailyQuota"
+      }
+    ]
+  },
+  "migrations": [
+    {
+      "tag": "v1-quota",
+      "new_sqlite_classes": [
+        "DailyQuota"
+      ]
+    }
+  ]
 }
