@@ -41,3 +41,18 @@
 
 /* Preserve intentional line breaks in guided cues. */
 #timer-message,#med-message,#med-transcript li{white-space:pre-line;}
+
+/* v0.6.85 — warm daylight, quiet blue-green night, and clearer surfaces */
+:root{--ivory:#f8f5ed;--paper:#fffcf6;--ink:#29483c;--muted:#52665b;--sage:#e4eee3;--gold:#b7894e;--line:#d2ddd1}
+:root[data-theme=evening]{--ivory:#182b2e;--paper:#233b3c;--ink:#eef2e7;--muted:#becfc7;--sage:#304a48;--gold:#dfb979;--line:#46615c}
+.hero h1 em{color:#527c65}.tinted,.monk{background:var(--sage)}
+.hub-card,.reflection,.daily,#meditate .studio,#meditate .session-panel{box-shadow:0 7px 26px rgba(39,65,49,.045);border-color:var(--line)}
+html[data-theme=evening] .hub-card,html[data-theme=evening] .reflection,html[data-theme=evening] .daily,html[data-theme=evening] #meditate .studio,html[data-theme=evening] #meditate .session-panel{box-shadow:0 7px 26px rgba(0,0,0,.13)}
+html[data-theme=evening] .primary,html[data-theme=evening] .chip[aria-pressed=true]{background:#b8d4bf;color:#1a332c}
+html[data-theme=evening] .hero h1 em{color:#b9d4b8}
+#day stop:first-child{stop-color:#f9ecd0}#day stop:last-child{stop-color:#e9f1df}
+#night stop:first-child{stop-color:#233a55}#night stop:last-child{stop-color:#819f98}
+#shore>circle{fill:#e7c082}#shore>rect:nth-of-type(2){fill:#a8c7b7}
+#sky>rect:nth-of-type(2){fill:#648b8d}#night-sand{fill:#899e90}
+#hero-sky stop:first-child{stop-color:#f9ecd1}#hero-sky stop:last-child{stop-color:#e2eddb}
+html[data-theme=evening] #hero-sky stop:first-child{stop-color:#263b50}html[data-theme=evening] #hero-sky stop:last-child{stop-color:#738e82}

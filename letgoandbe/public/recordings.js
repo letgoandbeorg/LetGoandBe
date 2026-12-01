@@ -9,7 +9,7 @@ window.sanctuaryAudioPath=({kind,minutes,sound="",id})=>{if(kind==="minute")retu
 (function(){
  const ready=new Map(),pending=new Map(),B=192,L=1420,T=100,END=240;
  const keyFor=(kind,sound)=>kind==='sound'&&window.SANCTUARY_SOUNDS.includes(sound)?sound:'quiet';
- const load=async(path,size)=>{const r=await fetch(path);if(!r.ok)throw Error('Audio download failed');const b=await r.arrayBuffer();if(b.byteLength!==size)throw Error('Incomplete custom audio');return new Blob([b]);};
+ const load=async(path,size)=>{const r=await fetch(path+'?rev=0685');if(!r.ok)throw Error('Audio download failed');const b=await r.arrayBuffer();if(b.byteLength!==size)throw Error('Incomplete custom audio');return new Blob([b]);};
  window.customSessionAudio={
   keyFor,
   prepare(kind,sound){const key=keyFor(kind,sound);if(ready.has(key))return Promise.resolve();if(pending.has(key))return pending.get(key);
