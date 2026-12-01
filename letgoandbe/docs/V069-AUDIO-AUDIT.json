@@ -1,0 +1,32 @@
+{
+  "1": {
+    "duration": 63.2,
+    "peak_before_encoding": 0.44249433279037476,
+    "bytes": 506156
+  },
+  "3": {
+    "duration": 183.2,
+    "peak_before_encoding": 0.5015856623649597,
+    "bytes": 1466156
+  },
+  "5": {
+    "duration": 303.2,
+    "peak_before_encoding": 0.5080543160438538,
+    "bytes": 2426156
+  },
+  "10": {
+    "duration": 603.2,
+    "peak_before_encoding": 0.46294286847114563,
+    "bytes": 4826156
+  },
+  "15": {
+    "duration": 903.2,
+    "peak_before_encoding": 0.5578060746192932,
+    "bytes": 7226156
+  },
+  "30": {
+    "duration": 1803.2,
+    "peak_before_encoding": 0.4549618661403656,
+    "bytes": 14426156
+  }
+}
