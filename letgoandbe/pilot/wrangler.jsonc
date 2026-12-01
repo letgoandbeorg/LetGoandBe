@@ -1,0 +1,51 @@
+{
+  "name": "letgoandbe-staging",
+  "assets": {
+    "directory": "../public",
+    "binding": "ASSETS",
+    "run_worker_first": [
+      "/api/*"
+    ]
+  },
+  "ai": {
+    "binding": "AI"
+  },
+  "vars": {
+    "AI_MODEL": "@cf/meta/llama-3.1-8b-instruct-fp8",
+    "PILOT_ONLY": "true"
+  },
+  "ratelimits": [
+    {
+      "name": "ASK_LIMIT",
+      "namespace_id": "21002",
+      "simple": {
+        "limit": 3,
+        "period": 60
+      }
+    }
+  ],
+  "observability": {
+    "enabled": false
+  },
+  "preview_urls": false,
+  "durable_objects": {
+    "bindings": [
+      {
+        "name": "DAILY_QUOTA",
+        "class_name": "DailyQuota"
+      }
+    ]
+  },
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "main": "../src/index.js",
+  "compatibility_date": "2026-11-30",
+  "workers_dev": true,
+  "migrations": [
+    {
+      "tag": "v1-quota",
+      "new_sqlite_classes": [
+        "DailyQuota"
+      ]
+    }
+  ]
+}
