@@ -1,0 +1,4 @@
+import test from 'node:test';import assert from 'node:assert/strict';import fs from 'node:fs';
+const read=p=>fs.readFileSync(new URL('../'+p,import.meta.url),'utf8');
+test('all twelve new guided mixes use static ambience gain and original session duration',()=>{const a=JSON.parse(read('docs/V0692-AUDIO-AUDIT.json'));for(const m of [1,3,5,10,15,30])for(const [k,gain] of [['aum',.46],['woodland',.9]]){const x=a[`${k}-${m}`];assert.equal(x.constant_bed_gain,gain);assert.ok(Math.abs(x.duration-(m*60+3.2))<.01);assert.ok(x.peak<.94);}});
+test('timer controls precede the cue and new smoke uses gradient',()=>{const h=read('public/index.html');assert.ok(!h.includes('YOUR MOMENT'));assert.ok(h.indexOf('id="med-start"')<h.indexOf('id="med-message"'));assert.ok(h.includes('id="incense-fade"'));assert.match(h,/id="censer-smoke" fill="url\(#incense-fade\)"/);});

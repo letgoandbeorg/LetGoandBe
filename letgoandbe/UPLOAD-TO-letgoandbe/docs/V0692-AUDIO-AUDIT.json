@@ -1,0 +1,86 @@
+{
+  "aum-1": {
+    "duration": 63.2,
+    "peak": 0.4763448238372803,
+    "constant_bed_gain": 0.46,
+    "fixed_master_gain": 1,
+    "bytes": 506156
+  },
+  "woodland-1": {
+    "duration": 63.2,
+    "peak": 0.4553462266921997,
+    "constant_bed_gain": 0.9,
+    "fixed_master_gain": 1,
+    "bytes": 506156
+  },
+  "aum-3": {
+    "duration": 183.2,
+    "peak": 0.5459668636322021,
+    "constant_bed_gain": 0.46,
+    "fixed_master_gain": 1,
+    "bytes": 1466156
+  },
+  "woodland-3": {
+    "duration": 183.2,
+    "peak": 0.5029580593109131,
+    "constant_bed_gain": 0.9,
+    "fixed_master_gain": 1,
+    "bytes": 1466156
+  },
+  "aum-5": {
+    "duration": 303.2,
+    "peak": 0.5237579941749573,
+    "constant_bed_gain": 0.46,
+    "fixed_master_gain": 1,
+    "bytes": 2426156
+  },
+  "woodland-5": {
+    "duration": 303.2,
+    "peak": 0.5056420564651489,
+    "constant_bed_gain": 0.9,
+    "fixed_master_gain": 1,
+    "bytes": 2426156
+  },
+  "aum-10": {
+    "duration": 603.2,
+    "peak": 0.4992097318172455,
+    "constant_bed_gain": 0.46,
+    "fixed_master_gain": 1,
+    "bytes": 4826156
+  },
+  "woodland-10": {
+    "duration": 603.2,
+    "peak": 0.4694349765777588,
+    "constant_bed_gain": 0.9,
+    "fixed_master_gain": 1,
+    "bytes": 4826156
+  },
+  "aum-15": {
+    "duration": 903.2,
+    "peak": 0.5705469846725464,
+    "constant_bed_gain": 0.46,
+    "fixed_master_gain": 1,
+    "bytes": 7226156
+  },
+  "woodland-15": {
+    "duration": 903.2,
+    "peak": 0.5535886287689209,
+    "constant_bed_gain": 0.9,
+    "fixed_master_gain": 1,
+    "bytes": 7226156
+  },
+  "aum-30": {
+    "duration": 1803.2,
+    "peak": 0.5191892385482788,
+    "constant_bed_gain": 0.46,
+    "fixed_master_gain": 1,
+    "bytes": 14426156
+  },
+  "woodland-30": {
+    "duration": 1803.2,
+    "peak": 0.45839110016822815,
+    "constant_bed_gain": 0.9,
+    "fixed_master_gain": 1,
+    "bytes": 14426156
+  }
+}
