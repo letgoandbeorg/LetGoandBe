@@ -1,5 +1,5 @@
 (function(){'use strict';
-const $=id=>document.getElementById(id), fields=['med-kind','med-duration','med-custom','environment','rhythm','direction','soundscape','sound-volume','narration-volume','med-voice','med-bell'], key='lgb-session-v1';
+const $=id=>document.getElementById(id), fields=['med-kind','med-duration','med-custom','environment','rhythm','direction','soundscape','sound-volume','narration-volume'], key='lgb-session-v1';
 function read(){try{return JSON.parse(localStorage.getItem(key)||'null')}catch{return null}}
 function set(id,val){const e=$(id);if(e.type==='checkbox'){if(typeof val==='boolean')e.checked=val;}else if(e.tagName==='SELECT'){if(Array.from(e.options).some(o=>o.value===val))e.value=val;}else if(Number.isFinite(Number(val))&&val!==null){e.value=Math.max(Number(e.min),Math.min(Number(e.max),Number(val)));}e.dispatchEvent(new Event('change'));}
 const saved=read();if(saved&&typeof saved==='object'){for(const id of fields)if(Object.hasOwn(saved,id))set(id,saved[id]);$('session-pref-status').textContent='Your saved setup is ready. Nothing was sent to a server.';}
