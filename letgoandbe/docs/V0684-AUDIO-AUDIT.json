@@ -1,0 +1,79 @@
+{
+  "preserved_count": 49,
+  "tracks": {
+    "quiet": {
+      "seconds": 123.36,
+      "bell_correlation": 1.0,
+      "peak": 0.2749,
+      "join_rms_250ms": [
+        [
+          0.0,
+          0.0
+        ]
+      ]
+    },
+    "water": {
+      "seconds": 123.36,
+      "bell_correlation": 1.0,
+      "peak": 0.296,
+      "join_rms_250ms": [
+        [
+          0.03846,
+          0.04471
+        ]
+      ]
+    },
+    "woodland": {
+      "seconds": 123.36,
+      "bell_correlation": 1.0,
+      "peak": 0.2749,
+      "join_rms_250ms": [
+        [
+          0.02747,
+          0.03009
+        ]
+      ]
+    },
+    "bowl": {
+      "seconds": 123.36,
+      "bell_correlation": 1.0,
+      "peak": 0.2749,
+      "join_rms_250ms": [
+        [
+          0.04988,
+          0.04663
+        ]
+      ]
+    },
+    "fire": {
+      "seconds": 123.36,
+      "bell_correlation": 1.0,
+      "peak": 0.2749,
+      "join_rms_250ms": [
+        [
+          0.01097,
+          0.0109
+        ]
+      ]
+    },
+    "aum": {
+      "seconds": 123.36,
+      "bell_correlation": 1.0,
+      "peak": 0.6854,
+      "join_rms_250ms": [
+        [
+          0.0355,
+          0.06006
+        ],
+        [
+          0.0355,
+          0.06006
+        ],
+        [
+          0.0355,
+          0.06006
+        ]
+      ]
+    }
+  }
+}
